@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PhishCheck: is this link phishing?</title>
+<meta name="description" content="Paste a link and see whether it looks like phishing, with plain-English reasons. The link is never opened.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1014'/%3E%3Cpath d='M16 5 26 9v7c0 6-4 10-10 12C10 26 6 22 6 16V9z' fill='%23ff6b57'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="logo" href="./">Phish<b>Check</b></a>
+  <a class="back" href="https://naname3108.github.io/#projects">by Anh Doan</a>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Is this link <span>phishing?</span></h1>
+    <p class="lead">Paste a link from an email or text. PhishCheck reads the address and tells you what looks wrong, in plain English. It never opens the link.</p>
+
+    <form id="form" class="box" autocomplete="off" novalidate>
+      <label for="url" class="sr">Link to check</label>
+      <input id="url" name="url" type="text" inputmode="url" spellcheck="false" maxlength="2048"
+             placeholder="https://paypal-login-verify.xyz/secure" autofocus>
+      <button id="go" type="submit" disabled>Loading…</button>
+    </form>
+
+    <div class="examples">
+      <span class="mute">Try:</span>
+      <button type="button" data-url="http://paypal-login-verify-account.xyz/secure">fake PayPal</button>
+      <button type="button" data-url="https://secure-update-appleid.com.verify-user.info/">fake Apple ID</button>
+      <button type="button" data-url="https://my-shop-xyz.web.app">free-hosting page</button>
+      <button type="button" data-url="https://github.com/naname3108">github.com</button>
+    </div>
+  </section>
+
+  <section id="result" class="result" hidden aria-live="polite">
+    <div class="verdict">
+      <div class="meter"><div id="needle"></div></div>
+      <div>
+        <p id="label" class="label"></p>
+        <p id="summary" class="mute"></p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Real website</dt><dd id="domain"></dd></div>
+      <div><dt>Risk score</dt><dd id="risk"></dd></div>
+      <div><dt>Model score</dt><dd id="model"></dd></div>
+    </dl>
+    <h2 id="flagsTitle">Red flags</h2>
+    <ul id="flags" class="flags"></ul>
+  </section>
+
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <section class="how">
+    <h2>How it works</h2>
+    <div class="grid">
+      <article><h3>1. Read the address</h3><p>The link is split into its parts. PhishCheck works out the <em>real</em> website, the part just before the ending, like <code>paypal.com</code> in <code>login.paypal.com</code>.</p></article>
+      <article><h3>2. Score the name</h3><p>A logistic regression on letter patterns, trained on 235,787 labelled links (PhiUSIIL, UCI 2024), rates how much the site name looks like known phishing names.</p></article>
+      <article><h3>3. Check red flags</h3><p>Rules catch tricks a model can't explain: fake brand names, raw IP addresses, look-alike letters, free hosting platforms and an <code>@</code> in the address.</p></article>
+    </div>
+    <p class="mute small" id="metrics"></p>
+    <p class="mute small">This is a learning project, not a security product. A "no red flags" result doesn't prove a link is safe. When in doubt, go to the website yourself instead of clicking.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Built by <a href="https://naname3108.github.io">Anh Minh Nhat Doan</a></span>
+  <a href="https://github.com/naname3108/phishcheck">Source on GitHub</a>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

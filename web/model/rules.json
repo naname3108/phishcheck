@@ -1,0 +1,257 @@
+{
+ "brands": {
+  "paypal": [
+   "paypal.com",
+   "paypal.me"
+  ],
+  "apple": [
+   "apple.com",
+   "icloud.com"
+  ],
+  "icloud": [
+   "icloud.com",
+   "apple.com"
+  ],
+  "microsoft": [
+   "microsoft.com",
+   "microsoftonline.com",
+   "live.com",
+   "office.com",
+   "outlook.com"
+  ],
+  "office365": [
+   "office.com",
+   "microsoft.com"
+  ],
+  "outlook": [
+   "outlook.com",
+   "live.com",
+   "office.com"
+  ],
+  "google": [
+   "google.com",
+   "gmail.com",
+   "youtube.com"
+  ],
+  "gmail": [
+   "gmail.com",
+   "google.com"
+  ],
+  "amazon": [
+   "amazon.com",
+   "amazon.co.uk",
+   "amazon.ca",
+   "amazon.de",
+   "amazon.in",
+   "amazonaws.com"
+  ],
+  "netflix": [
+   "netflix.com"
+  ],
+  "facebook": [
+   "facebook.com",
+   "fb.com",
+   "meta.com"
+  ],
+  "instagram": [
+   "instagram.com"
+  ],
+  "whatsapp": [
+   "whatsapp.com"
+  ],
+  "linkedin": [
+   "linkedin.com"
+  ],
+  "chase": [
+   "chase.com",
+   "jpmorganchase.com"
+  ],
+  "wellsfargo": [
+   "wellsfargo.com"
+  ],
+  "bankofamerica": [
+   "bankofamerica.com"
+  ],
+  "citibank": [
+   "citi.com",
+   "citibank.com"
+  ],
+  "usps": [
+   "usps.com"
+  ],
+  "fedex": [
+   "fedex.com"
+  ],
+  "dhl": [
+   "dhl.com"
+  ],
+  "ups": [
+   "ups.com"
+  ],
+  "irs": [
+   "irs.gov"
+  ],
+  "docusign": [
+   "docusign.com",
+   "docusign.net"
+  ],
+  "dropbox": [
+   "dropbox.com"
+  ],
+  "adobe": [
+   "adobe.com"
+  ],
+  "coinbase": [
+   "coinbase.com"
+  ],
+  "binance": [
+   "binance.com"
+  ],
+  "metamask": [
+   "metamask.io"
+  ],
+  "steam": [
+   "steampowered.com",
+   "steamcommunity.com"
+  ],
+  "walmart": [
+   "walmart.com"
+  ],
+  "ebay": [
+   "ebay.com"
+  ],
+  "venmo": [
+   "venmo.com"
+  ],
+  "zelle": [
+   "zellepay.com"
+  ],
+  "github": [
+   "github.com",
+   "github.io"
+  ]
+ },
+ "trusted": [
+  "adobe.com",
+  "amazon.com",
+  "anthropic.com",
+  "apple.com",
+  "bankofamerica.com",
+  "bbc.com",
+  "bing.com",
+  "capitalone.com",
+  "chase.com",
+  "citi.com",
+  "claude.ai",
+  "cloudflare.com",
+  "cnn.com",
+  "coinbase.com",
+  "dhl.com",
+  "docusign.com",
+  "dropbox.com",
+  "duckduckgo.com",
+  "ebay.com",
+  "facebook.com",
+  "fedex.com",
+  "github.com",
+  "gitlab.com",
+  "gmail.com",
+  "google.com",
+  "hackthebox.com",
+  "icloud.com",
+  "instagram.com",
+  "irs.gov",
+  "linkedin.com",
+  "live.com",
+  "microsoft.com",
+  "microsoftonline.com",
+  "missouristate.edu",
+  "mozilla.org",
+  "netflix.com",
+  "nytimes.com",
+  "office.com",
+  "openai.com",
+  "outlook.com",
+  "paypal.com",
+  "python.org",
+  "reddit.com",
+  "slack.com",
+  "spotify.com",
+  "stackoverflow.com",
+  "target.com",
+  "twitter.com",
+  "ups.com",
+  "usps.com",
+  "venmo.com",
+  "walmart.com",
+  "wellsfargo.com",
+  "whatsapp.com",
+  "wikipedia.org",
+  "x.com",
+  "yahoo.com",
+  "youtube.com",
+  "zoom.us"
+ ],
+ "hosting": [
+  "000webhostapp.com",
+  "amazonaws.com",
+  "azurewebsites.net",
+  "bit.ly",
+  "blogspot.com",
+  "cf-ipfs.com",
+  "cloudflare-ipfs.com",
+  "duckdns.org",
+  "dweb.link",
+  "firebaseapp.com",
+  "fleek.co",
+  "forms.gle",
+  "github.io",
+  "glitch.me",
+  "godaddysites.com",
+  "herokuapp.com",
+  "ipfs.io",
+  "is.gd",
+  "netlify.app",
+  "ngrok-free.app",
+  "ngrok.io",
+  "pages.dev",
+  "pantheonsite.io",
+  "repl.co",
+  "replit.app",
+  "sites.google.com",
+  "square.site",
+  "t.co",
+  "tinyurl.com",
+  "vercel.app",
+  "web.app",
+  "webwave.dev",
+  "weebly.com",
+  "weeblysite.com",
+  "windows.net",
+  "wixsite.com",
+  "workers.dev"
+ ],
+ "suspicious_words": [
+  "login",
+  "signin",
+  "sign-in",
+  "verify",
+  "verification",
+  "secure",
+  "account",
+  "update",
+  "confirm",
+  "billing",
+  "wallet",
+  "unlock",
+  "suspend",
+  "support",
+  "recovery",
+  "password",
+  "invoice",
+  "refund",
+  "claim",
+  "gift",
+  "bonus"
+ ]
+}
